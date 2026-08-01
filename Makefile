@@ -19,7 +19,7 @@
 # test build, we're building with the .rst files that generated our
 # .po files.
 
-CPYTHON_CURRENT_COMMIT := dc3c075d9eebc82c63ec54bb3f217d67b2aea914
+CPYTHON_CURRENT_COMMIT := 63014715992959c736c6ae57b375e961fac8d87d
 LANGUAGE := tr
 BRANCH := 3.12
 
